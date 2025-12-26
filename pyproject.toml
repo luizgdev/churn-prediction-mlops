@@ -1,0 +1,32 @@
+[project]
+name = "churn-prediction-mlops"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Luiz Gustavo da Costa Gonçalves",email = "luizg.dev@gmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14,<4.0"
+dependencies = [
+    "pandas (>=2.3.3,<3.0.0)",
+    "numpy (>=2.4.0,<3.0.0)",
+    "scikit-learn (>=1.8.0,<2.0.0)",
+    "matplotlib (>=3.10.8,<4.0.0)",
+    "seaborn (>=0.13.2,<0.14.0)",
+    "joblib (>=1.5.3,<2.0.0)",
+    "kagglehub (>=0.3.13,<0.4.0)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependency-groups]
+dev = [
+    "pytest (>=9.0.2,<10.0.0)",
+    "ruff (>=0.14.10,<0.15.0)",
+    "taskipy (>=1.14.1,<2.0.0)",
+    "ipykernel (>=7.1.0,<8.0.0)",
+    "dvc (>=3.65.0,<4.0.0)"
+]

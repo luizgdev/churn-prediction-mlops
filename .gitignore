@@ -1,0 +1,22 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual Envs
+.venv/
+env/
+
+# Data (Nunca suba dados para o git, usaremos DVC depois)
+#data/
+
+# Modelos (Nunca suba binários grandes, usaremos DVC depois)
+models/*.pkl
+models/*.joblib
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# IDE settings
+.vscode/
+.idea/
