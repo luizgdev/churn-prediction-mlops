@@ -1,4 +1,3 @@
-```markdown
 # 📉 End-to-End Telco Churn Prediction (MLOps)
 
 ![Python](https://img.shields.io/badge/Python-3.11-blue) ![Docker](https://img.shields.io/badge/Docker-Ready-2496ED) ![FastAPI](https://img.shields.io/badge/FastAPI-Serving-009688) ![Status](https://img.shields.io/badge/Status-Completed-success)
@@ -150,8 +149,6 @@ poetry run pytest
 }
 
 ```
-
----
 
 *Built as a Portfolio Project focusing on MLOps Best Practices.*
 
