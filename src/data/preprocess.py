@@ -21,8 +21,8 @@ class DataCleaner(BaseEstimator, TransformerMixin):
         df = df.rename(columns={'gender': 'Gender', 'tenure': 'Tenure'})   
         
         # 2. Drop useless columns
-        if 'CustomerID' in df.columns:
-            df = df.drop('CustomerID', axis=1)
+        if 'customerID' in df.columns:
+            df = df.drop('customerID', axis=1)
 
         # 3. Convert TotalCharges to numeric
         if 'TotalCharges' in df.columns:
@@ -31,10 +31,10 @@ class DataCleaner(BaseEstimator, TransformerMixin):
             # Business Rule: If Tenure is 0 (or null), TotalCharges is 0
             df['TotalCharges'] = df['TotalCharges'].fillna(0)
 
-        # 4. Text Normalization for Columns
+        # 4. Text Normalization for Categorical Columns
         # Applies Title Case to the content (e.g., "bank transfer" -> "Bank Transfer")
-        df_cols = df.columns
-        for col in df_cols:
+        cat_cols = df.select_dtypes(include='object').columns
+        for col in cat_cols:
             df[col] = df[col].astype(str).str.strip().str.title()
 
         return df

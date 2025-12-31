@@ -1,0 +1,10 @@
+.git
+.venv
+.dvc
+__pycache__
+notebooks
+tests
+reports
+data
+.coverage
+.pytest_cache

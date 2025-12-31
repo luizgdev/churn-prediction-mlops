@@ -7,16 +7,30 @@ __pycache__/
 .venv/
 env/
 
-# Data (Nunca suba dados para o git, usaremos DVC depois)
-#data/
+# Data (Ignora CSVs, mas mantém a estrutura de pastas e arquivos .dvc)
+data/raw/*.csv
+data/processed/*.csv
+data/external/*.csv
+# Mantém os arquivos de rastreamento do DVC
+!data/**/*.dvc
 
-# Modelos (Nunca suba binários grandes, usaremos DVC depois)
-models/*.pkl
-models/*.joblib
+# Modelos
+# Se seu modelo for > 100MB, mantenha a linha abaixo descomentada.
+# Como é um portfólio e queremos que o Docker funcione direto, vamos permitir subir o joblib:
+# models/*.pkl
+# models/*.joblib
 
-# Jupyter Notebook
+# Jupyter Notebook checkpoints
 .ipynb_checkpoints
+
+# Reports (Queremos subir as imagens e métricas, então não ignoramos a pasta reports)
+# reports/
 
 # IDE settings
 .vscode/
 .idea/
+
+# Arquivos de sistema e temporários
+.DS_Store
+coverage.xml
+*.coverage
